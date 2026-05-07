@@ -1,0 +1,16 @@
+pandas
+numpy
+openpyxl
+scikit-learn
+statsmodels
+prophet
+xgboost
+tensorflow
+fastapi
+uvicorn[standard]
+joblib
+matplotlib
+seaborn
+holidays
+python-dotenv
+httpx
